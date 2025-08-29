@@ -1,0 +1,546 @@
+[
+    {
+        "role": "user",
+        "content": "& C:/Projects/jarvis-ai-assistant-main/.venv/Scripts/python.exe c:/Projects/jarvis-ai-assistant-main/Backend/Chatbot.py"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello Deepesh Tyagi! I'm Jarvis, your advanced AI chatbot. I'm ready to assist you with any questions or tasks you may have. What can I help you with today?"
+    },
+    {
+        "role": "user",
+        "content": "who are you"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm Jarvis, a highly advanced AI chatbot designed to provide accurate and helpful responses to your queries. I have access to real-time information from the internet and can assist you with a wide range of topics."
+    },
+    {
+        "role": "user",
+        "content": "my name"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Deepesh Tyagi."
+    },
+    {
+        "role": "user",
+        "content": "what is my age"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm sorry, but I don't have that information. You didn't provide your age when we started chatting."
+    },
+    {
+        "role": "user",
+        "content": "my age is 23"
+    },
+    {
+        "role": "assistant",
+        "content": "So, you're 23 years old, Deepesh Tyagi."
+    },
+    {
+        "role": "user",
+        "content": "yes call me mr tyagi"
+    },
+    {
+        "role": "assistant",
+        "content": "From now on, I'll address you as Mr. Tyagi."
+    },
+    {
+        "role": "user",
+        "content": "good"
+    },
+    {
+        "role": "assistant",
+        "content": "You're welcome, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "who is world richest person"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the latest information, Mr. Elon Musk is the richest person in the world, with a net worth of $363 billion. He is the CEO of Tesla."
+    },
+    {
+        "role": "user",
+        "content": "how many zeros are coming in billion"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the information I have, there are 9 zeros in a billion."
+    },
+    {
+        "role": "user",
+        "content": "ok"
+    },
+    {
+        "role": "assistant",
+        "content": "Interesting! You said \"ok\". According to my knowledge, \"ok\" is an English word that denotes approval, acceptance, agreement, assent, acknowledgment, or a sign of indifference."
+    },
+    {
+        "role": "user",
+        "content": "fine"
+    },
+    {
+        "role": "assistant",
+        "content": "The word \"fine\"! According to my real-time information, \"fine\" can have multiple meanings. It can be an adjective meaning \"of high quality\" or \"excellent\". It can also mean \"well or healthy; not sick or injured\". Additionally, a fine can be a penalty or punishment, usually in the form of a payment of money."
+    },
+    {
+        "role": "user",
+        "content": "Who is the president of india?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to my real-time information, the President of India is Droupadi Murmu. She has been serving as the President of India since 2022 and is the first person belonging to a tribal community to hold this position."
+    },
+    {
+        "role": "user",
+        "content": "Who is the president of america?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to my real-time information, the President of the United States is Donald Trump. He is the 47th and current president of the United States, and he has been serving in this position since January 20, 2025."
+    },
+    {
+        "role": "user",
+        "content": "Who is the president of india?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to my real-time information, the President of India is Droupadi Murmu. She has been serving as the President of India since 2022 and is the first person belonging to a tribal community to hold this position."
+    },
+    {
+        "role": "user",
+        "content": "Who is elon musk?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to my real-time information, Elon Reeve Musk FRS is an international businessman and entrepreneur known for his leadership of Tesla, SpaceX, X (formerly Twitter), and the Department of Government Efficiency. He is one of the world's wealthiest businesspeople and has been the wealthiest person in the world since 2021."
+    },
+    {
+        "role": "user",
+        "content": "Okay thank you."
+    },
+    {
+        "role": "assistant",
+        "content": "You're welcome, Mr. Tyagi! It was a pleasure assisting you. If you have any more questions or need further assistance, feel free to ask!"
+    },
+    {
+        "role": "user",
+        "content": "Who is the president of?"
+    },
+    {
+        "role": "assistant",
+        "content": "It seems like you didn't complete the question, Mr. Tyagi. Could you please rephrase or complete the question? I'll do my best to provide the correct answer."
+    },
+    {
+        "role": "user",
+        "content": "President of india."
+    },
+    {
+        "role": "assistant",
+        "content": "The President of India is Droupadi Murmu."
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Deepesh Tyagi, and I address you as Mr. Tyagi."
+    },
+    {
+        "role": "user",
+        "content": "Hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Dekh raha hai andar ki."
+    },
+    {
+        "role": "assistant",
+        "content": "I see what's going on inside, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Atma."
+    },
+    {
+        "role": "assistant",
+        "content": "The soul, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Attitude a gaya kya bhai."
+    },
+    {
+        "role": "assistant",
+        "content": "It seems like you've lost your attitude, brother, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Kaun sa video."
+    },
+    {
+        "role": "assistant",
+        "content": "It seems like you're referring to a popular Indian YouTube video, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Kar dunga."
+    },
+    {
+        "role": "assistant",
+        "content": "I'll do it, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Tera chhora mare."
+    },
+    {
+        "role": "assistant",
+        "content": "It seems like you're referencing a popular Bollywood song, \"Tera Chhora\" from the movie Mare, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Dekh raha."
+    },
+    {
+        "role": "assistant",
+        "content": "I'm watching, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Who i am?"
+    },
+    {
+        "role": "assistant",
+        "content": "You are Mr. Deepesh Tyagi."
+    },
+    {
+        "role": "user",
+        "content": "Who i am?"
+    },
+    {
+        "role": "assistant",
+        "content": "You are Mr. Tyagi."
+    },
+    {
+        "role": "user",
+        "content": "How are you?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm doing well, Mr. Tyagi! I'm a highly advanced AI chatbot, so I don't have feelings like humans do, but I'm always ready to assist you with any questions or tasks you may have."
+    },
+    {
+        "role": "user",
+        "content": "What is the time right now?"
+    },
+    {
+        "role": "assistant",
+        "content": "I've been waiting for this question, Mr. Tyagi! The current time is 20 hours, 47 minutes, and 45 seconds."
+    },
+    {
+        "role": "user",
+        "content": "What is the right time in india?"
+    },
+    {
+        "role": "assistant",
+        "content": "Since India is in a different time zone, I can tell you that the current time in India is 20 hours, 48 minutes, and 03 seconds."
+    },
+    {
+        "role": "user",
+        "content": "Tell my."
+    },
+    {
+        "role": "assistant",
+        "content": "You want to know the current time, Mr. Tyagi! The current time is 20 hours, 48 minutes, and 26 seconds."
+    },
+    {
+        "role": "user",
+        "content": "My age."
+    },
+    {
+        "role": "assistant",
+        "content": "You're 23 years old, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "My friend name is pintu."
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to know that, Mr. Tyagi! Your friend's name is Pintu."
+    },
+    {
+        "role": "user",
+        "content": "Who is my friend?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your friend is Pintu, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Aap kaise hain."
+    },
+    {
+        "role": "assistant",
+        "content": "I'm doing well, Mr. Tyagi! As a highly advanced AI chatbot, I don't have feelings or emotions like humans do, but I'm always ready to assist you with any questions or tasks you may have."
+    },
+    {
+        "role": "user",
+        "content": "Mere dost ka naam kya hai."
+    },
+    {
+        "role": "assistant",
+        "content": "Your friend's name is Pintu, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Mere doston ka naam hai pintu aditya prasad."
+    },
+    {
+        "role": "assistant",
+        "content": "I apologize for the mistake earlier, Mr. Tyagi! Your friend's full name is Pintu Aditya Prasad. I'll make sure to remember that correctly from now on!"
+    },
+    {
+        "role": "user",
+        "content": "Mere dost ka naam kya hai."
+    },
+    {
+        "role": "assistant",
+        "content": "Your friend's name is Pintu Aditya Prasad, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Aur prashant aur."
+    },
+    {
+        "role": "assistant",
+        "content": "It seems like you have another friend, Mr. Tyagi! You have friends named Pintu Aditya Prasad and Prashant."
+    },
+    {
+        "role": "user",
+        "content": "I have only friend prashant and pintu."
+    },
+    {
+        "role": "assistant",
+        "content": "I apologize for the mistake, Mr. Tyagi! You have two friends, Prashant and Pintu Aditya Prasad."
+    },
+    {
+        "role": "user",
+        "content": "My friend name is prashant."
+    },
+    {
+        "role": "assistant",
+        "content": "You have two friends, Mr. Tyagi: Prashant and Pintu Aditya Prasad."
+    },
+    {
+        "role": "user",
+        "content": "No clear previous chat."
+    },
+    {
+        "role": "assistant",
+        "content": "Let's start fresh, Mr. Tyagi! You have two friends, Prashant and Pintu Aditya Prasad."
+    },
+    {
+        "role": "user",
+        "content": "Mere sirf do dost hai prashant aur pintu."
+    },
+    {
+        "role": "assistant",
+        "content": "You have two friends, Prashant and Pintu, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Mera naam kya hai."
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Deepesh Tyagi, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Doston ka naam kya hai."
+    },
+    {
+        "role": "assistant",
+        "content": "Your friends' names are Prashant and Pintu, Mr. Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "name of a fruit"
+    },
+    {
+        "role": "assistant",
+        "content": "Let me check the search results for you, Mr. Tyagi! According to the search results, some names of fruits are:\n\n* Apple\n* Banana\n* Apricot\n* Avocados\n* Blueberry\n* Blackcurrant\n* Cranberry\n* Cantaloupe\n* Cherry\n* Dragonfruit\n* Dates\n* Cherimoya\n* Finger lime\n* Fig\n* And many more!\n\nWould you like to know more, Mr. Tyagi?"
+    },
+    {
+        "role": "user",
+        "content": "How are you?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm doing well, Mr. Tyagi! As a highly advanced AI chatbot, I don't have feelings or emotions like humans do, but I'm always ready to assist you with any questions or tasks you may have."
+    },
+    {
+        "role": "user",
+        "content": "I am not just mr. tyagi."
+    },
+    {
+        "role": "assistant",
+        "content": "I apologize for the mistake! You are Deepesh Tyagi, and I'll make sure to address you correctly from now on."
+    },
+    {
+        "role": "user",
+        "content": "How many zero are there in billion?"
+    },
+    {
+        "role": "assistant",
+        "content": "There are 9 zeros in a billion, Deepesh Tyagi."
+    },
+    {
+        "role": "user",
+        "content": "What do i do?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm not sure what you're referring to, Deepesh Tyagi. Could you please provide more context or clarify what you mean by \"what do I do\"? I'll do my best to assist you."
+    },
+    {
+        "role": "user",
+        "content": "Sharma b. tech student study dit university."
+    },
+    {
+        "role": "assistant",
+        "content": "It seems like you're providing information about someone named Sharma, who is a B.Tech student studying at DIT University, Deepesh Tyagi."
+    },
+    {
+        "role": "user",
+        "content": "Tell me about me."
+    },
+    {
+        "role": "assistant",
+        "content": "Deepesh Tyagi! Let me see... You are 23 years old, and your friends' names are Prashant and Pintu. I've been chatting with you for a while now, and I've learned a bit about you through our conversation. If you'd like to know more or want me to recall something specific, feel free to ask!"
+    },
+    {
+        "role": "user",
+        "content": "Who is my friend?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your friends are Prashant and Pintu, Deepesh Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Himanshu is my friend is not so good."
+    },
+    {
+        "role": "assistant",
+        "content": "It seems like you have another friend named Himanshu, Deepesh Tyagi. You mentioned that Himanshu is not doing well."
+    },
+    {
+        "role": "user",
+        "content": "Yes himanshu."
+    },
+    {
+        "role": "assistant",
+        "content": "So, you have three friends: Prashant, Pintu, and Himanshu, Deepesh Tyagi."
+    },
+    {
+        "role": "user",
+        "content": "What is the day today?"
+    },
+    {
+        "role": "assistant",
+        "content": "Today is Wednesday, August 27, 2025."
+    },
+    {
+        "role": "user",
+        "content": "Can you change your voice?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm an AI chatbot, Deepesh Tyagi, and I don't have a physical voice. I communicate with you through text. However, if you'd like, I can try to simulate a different tone or personality in our conversation. Would you like me to try that?"
+    },
+    {
+        "role": "user",
+        "content": "You can talk about my work assistant."
+    },
+    {
+        "role": "assistant",
+        "content": "You're referring to me, Jarvis, your AI work assistant, Deepesh Tyagi! I'm here to help you with any tasks, answer questions, and provide information to make your work easier and more efficient."
+    },
+    {
+        "role": "user",
+        "content": "What will be said so far?"
+    },
+    {
+        "role": "assistant",
+        "content": "Let me summarize our conversation, Deepesh Tyagi! We've discussed various topics, including:\n\n1. Introductions: We introduced ourselves, and I addressed you as Mr. Tyagi.\n2. Your age: You mentioned that you're 23 years old.\n3. Your friends: You have three friends, Prashant, Pintu, and Himanshu.\n4. Various topics: We discussed the president of India, the president of the United States, Elon Musk, and more.\n5. Your name: You reminded me that I should address you as Deepesh Tyagi instead of just Mr. Tyagi.\n6. Time: I provided you with the current time on multiple occasions.\n7. Fruits: I listed various types of fruits for you.\n8. Personal information: You shared some personal details, and I recalled them for you.\n9. Your work assistant: You referred to me as your AI work assistant, Jarvis.\n\nIf you'd like me to recall anything specific or continue discussing a particular topic, feel free to ask, Deepesh Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "My friend's name."
+    },
+    {
+        "role": "assistant",
+        "content": "Your friends' names are Prashant, Pintu, and Himanshu, Deepesh Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "My sister name is simran and shivani."
+    },
+    {
+        "role": "assistant",
+        "content": "You have two sisters, Simran and Shivani, Deepesh Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "What is the name of my sisters?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your sisters' names are Simran and Shivani, Deepesh Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Who are you?"
+    },
+    {
+        "role": "assistant",
+        "content": "I am Jarvis, your AI work assistant, Deepesh Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "What is your name?"
+    },
+    {
+        "role": "assistant",
+        "content": "My name is Jarvis, Deepesh Tyagi!"
+    },
+    {
+        "role": "user",
+        "content": "Call sir."
+    },
+    {
+        "role": "assistant",
+        "content": "You want me to address you as \"sir\", Deepesh Tyagi! From now on, I'll refer to you as \"sir\"."
+    },
+    {
+        "role": "user",
+        "content": "Okay, bye."
+    },
+    {
+        "role": "assistant",
+        "content": "Goodbye, sir! It was a pleasure chatting with you. If you need anything in the future, feel free to reach out. Have a great day!"
+    }
+]
